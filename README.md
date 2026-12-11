@@ -26,8 +26,8 @@ The main objective of this project is to implement the Random Forest Algorithm f
 ```
 /*
 Program to implement the Random Forest Algorithm to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data.
-Developed by: Abhishek Kannan M
-RegisterNumber: 212224040007
+Developed by: Mohamed zabir khan A
+RegisterNumber: 212224230162
 
 import numpy as np
 import pandas as pd
